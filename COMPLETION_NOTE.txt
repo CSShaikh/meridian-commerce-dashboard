@@ -1,0 +1,20 @@
+JOB ID: bcl9bRqTECpv3DMJS2qA
+PROJECT: Build Interactive Grid Cards and Data Tables | Aditi Nair
+
+STATUS
+Implemented the responsive React sales dashboard UI, summary cards, transaction table, API loading/validation/error handling, search, status filtering, sorting, reset behavior, and responsive navigation.
+
+AGREED COMPENSATION
+INR 949 — agreed compensation noted for this assignment. This note does not state that payment has been received.
+
+SOURCE REPOSITORY
+GitHub repository URL: Not yet supplied / not published from this workspace.
+
+LIVE DEPLOYMENT
+HTTPS deployment URL: Not yet supplied / not deployed from this workspace.
+
+VALIDATION
+The default fixture data was checked against the API specification (36 transactions, 28 paid orders, INR 46,337 paid revenue, INR 1,654.89 average paid order). npm install did not complete within the available execution window, so npm run build and browser-based test execution remain pending. See TEST_CASES.csv for individual test status.
+
+SUBMISSION REMINDER
+Publish the full project source and fixtures to GitHub, run the production build, deploy the default profile to Vercel or Netlify, verify reviewer access, and add the resulting URLs before submitting the final Drive folder.

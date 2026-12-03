@@ -1,0 +1,16 @@
+ID,Area,Action,Expected,Actual,Result,Browser_and_version,Evidence_or_limitation
+T01,Normal endpoints,Load default fixture,36 transactions and 4 metrics match API,"Fixture audit: 36 rows; 28 Paid; Paid total INR 46,337; supplied average INR 1,654.89",PASS — fixture audit only,Not applicable,Verified directly against supplied JSON and API specification; browser load not run
+T02,Search,Search TX-1048,One matching row,Not run,NOT RUN,Not tested,Browser interaction not executed
+T03,Search,Search travel mug ignoring case,Only Travel Mug rows,Not run,NOT RUN,Not tested,Browser interaction not executed
+T04,Status,Select Refunded,Only refunded rows,Not run,NOT RUN,Not tested,Browser interaction not executed
+T05,Combined,Search and filter together,Intersection only,Not run,NOT RUN,Not tested,Browser interaction not executed
+T06,Sort,Toggle total sort,Numeric ascending then descending,Not run,NOT RUN,Not tested,Browser interaction not executed
+T07,Sort,Toggle date sort,Chronological ascending then descending,Not run,NOT RUN,Not tested,Browser interaction not executed
+T08,No match,Search nonexistent ID,Clear no-match state and reset,Not run,NOT RUN,Not tested,Browser interaction not executed
+T09,Empty profile,Set /api/empty and reload,Zero metrics; empty state,Not run,NOT RUN,Not tested,Requires local Vite runtime
+T10,Error profile,Set /api/error and reload,Readable error and retry control,Not run,NOT RUN,Not tested,Requires local Vite runtime
+T11,Responsive,"320, 390, 768, 1440 px",No page overflow; table scroll contained,Responsive breakpoints and contained table scrolling implemented; visual check not run,PARTIAL — code review,Not tested,Manual viewport verification remains
+T12,Keyboard,Tab and activate controls,Visible focus and usable controls,Semantic controls and visible focus styles implemented; keyboard test not run,PARTIAL — code review,Not tested,Manual keyboard verification remains
+T13,Browser,Chrome and Firefox; Safari if available,"Record browser/version, actual outcomes and limitations",Not run,NOT RUN,Not tested,No browser automation/session available
+T14,Deployment,Open live URL and reload,Normal profile data loads; no critical console errors,Not deployed,NOT RUN,Not tested,GitHub and deployment URLs still need to be created and verified
+T15,Loading,Throttle network and reload,Visible loading state before data renders,Loading state implemented; throttled-network test not run,PARTIAL — code review,Not tested,Manual network-throttle verification remains
